@@ -238,8 +238,5 @@ This analysis can help an EdTech organization:
 
 **Md Sarib**
 
-MBA (Data Science) Candidate  
-SQL | Python | Analytics | Business Intelligence
-
 LinkedIn:
 https://linkedin.com/in/md-sarib-2146b8216
